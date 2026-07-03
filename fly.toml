@@ -9,7 +9,7 @@ primary_region = "lhr"
   RAILS_SERVE_STATIC_FILES = "true"
 
 [http_service]
-  internal_port = 80
+  internal_port = 8080
   force_https = true
   auto_stop_machines = "stop"
   auto_start_machines = true
@@ -22,7 +22,7 @@ primary_region = "lhr"
 
 [checks]
   [checks.health]
-    port = 80
+    port = 8080
     type = "http"
     interval = "10s"
     timeout = "2s"
