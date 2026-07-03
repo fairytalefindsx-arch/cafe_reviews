@@ -38,18 +38,19 @@ generic Fly deploy.
    fly auth login
    ```
 
-2. **Create the app** (first time only). The app name in `fly.toml` is
-   `cafe-reviewer` — change it there (and below) if that name is taken:
+2. **Create the app** (first time only), under the `roll-with-it` org. The app
+   name in `fly.toml` is `cafe-reviewer` — change it there (and below) if that
+   name is taken:
 
    ```bash
-   fly apps create cafe-reviewer
+   fly apps create cafe-reviewer --org roll-with-it
    ```
 
 3. **Create a Postgres cluster and attach it.** This sets the `DATABASE_URL`
    secret on the app automatically:
 
    ```bash
-   fly postgres create --name cafe-reviewer-db
+   fly postgres create --name cafe-reviewer-db --org roll-with-it
    fly postgres attach cafe-reviewer-db --app cafe-reviewer
    ```
 
