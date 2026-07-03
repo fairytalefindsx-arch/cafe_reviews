@@ -1,0 +1,6 @@
+<div class="flex items-center justify-between py-1.5">
+  <span class="text-slate-600"><%= Review.rating_label(field) %></span>
+  <span class="inline-flex items-center justify-center h-8 w-8 rounded-md bg-indigo-600 text-white text-sm font-bold">
+    <%= review.public_send(field) %>
+  </span>
+</div>

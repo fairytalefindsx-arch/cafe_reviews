@@ -1,0 +1,11 @@
+<div>
+  <div class="mb-2 text-base font-medium text-slate-700"><%= Review.rating_label(field) %></div>
+  <div class="flex gap-2">
+    <% (1..5).each do |n| %>
+      <label class="flex-1 flex items-center justify-center h-14 rounded-lg border-2 border-slate-300 bg-white text-lg font-semibold text-slate-700 cursor-pointer select-none has-[:checked]:bg-indigo-600 has-[:checked]:text-white has-[:checked]:border-indigo-600 active:scale-95 transition">
+        <%= form.radio_button field, n, class: "sr-only", required: true %>
+        <%= n %>
+      </label>
+    <% end %>
+  </div>
+</div>

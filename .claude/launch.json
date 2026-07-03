@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "rails-server",
+      "runtimeExecutable": "wsl.exe",
+      "runtimeArgs": [
+        "-e", "bash", "-lc",
+        "export PATH=/home/rikki/.rbenv/shims:/home/rikki/.rbenv/bin:$PATH && cd ~/dev/cafe_reviews && bin/rails tailwindcss:build && bin/rails server -p 3456 -b 0.0.0.0"
+      ],
+      "port": 3456
+    }
+  ]
+}
